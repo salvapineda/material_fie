@@ -161,6 +161,14 @@ Para el próximo día
 25/11/26
 - Potencia en circuitos trifásicos
 - Ejercicios 10-1, 10-2, 10-3, 10-5
+27/11/26
+- Compensación reactiva trifásica
+- Ejercicios 10-6, 10-7, 10-8
+30/11/26
+- Medida de potencia en trifásica
+- Métodos dos vatímetros
+- Método un vatímetro
+- Ejercicios 10-10, 10-11, 10-15, 10-19
 
 
 
